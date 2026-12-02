@@ -1,0 +1,3 @@
+# pytest configuration only; the project is not packaged.
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+# Test/demo/benchmark only. The compiler package itself is standard-library only (DECISIONS.md, decision 2).
+duckdb==2.0.1
+pytest==9.2.0
+# Coverage report only (`make coverage`): pytest-cov wires coverage.py into pytest.
+coverage==7.18.0
+pytest-cov==7.1.0
